@@ -2,3 +2,4 @@
 
 1. /Common/config/config.php  
 Common Config 目录下，除了可以通过 C 函数来调用以外，还可以通过 define 设置自定义的常量，供全局调用。
+2. PHP 本身对 Float 数据处理不是太精确，可以考虑使用 String 来处理 Float 数据
