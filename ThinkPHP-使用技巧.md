@@ -1,4 +1,4 @@
 既然是使用技巧就不一定是官方的建议的规范，不过这些使用技巧，可以帮助你较好的部署和设置。
 
-1. /Common/config/config.php
+1. /Common/config/config.php  
 Common Config 目录下，除了可以通过 C 函数来调用以外，还可以通过 define 设置自定义的常量，供全局调用。
