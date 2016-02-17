@@ -1,6 +1,3 @@
-# Sublime Snippet
-你知道的...不懂的，请留言...
-
 ```
 <snippet>
     <content><![CDATA[
